@@ -1,1 +1,1 @@
-You can find MS-TL to install from the Microsoft Store [Link to MS-TL in the Microsoft Store](https://www.microsoft.com/store/apps/9P43CC7WSQ8X)
+You can find MS-TL to install from the Microsoft Store [here](https://www.microsoft.com/store/apps/9P43CC7WSQ8X).
