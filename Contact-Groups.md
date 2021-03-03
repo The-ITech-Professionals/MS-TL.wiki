@@ -20,7 +20,7 @@ Then search for a user you would like to add to the group by typing their name.
 
 ![ManageContactGroups5](https://user-images.githubusercontent.com/721254/109793833-453d7d00-7c69-11eb-88b3-c85895664bf5.png)
 
-Then click on their name when you see the right user, then click Add user.
+Once you see the right user click on their name then click Add user.
 
 ![ManageContactGroups6](https://user-images.githubusercontent.com/721254/109793929-630ae200-7c69-11eb-9a3f-bac9aa7d68cb.png)
 
