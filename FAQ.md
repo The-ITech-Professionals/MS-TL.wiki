@@ -1,2 +1,5 @@
 ### How do I request a new feature to be added?
-Use "Report an issue" from the Help menu in MS-TL, then select the Feature request option in the newly opened window. Alternatively click Issues in the top navigation on the MS-TL GitHub, then New issue and choose feature request.
+Use "Report an issue" from the Help menu in MS-TL, then select the Feature request option in the newly opened window. Alternatively, click Issues in the top navigation on the MS-TL GitHub, then New issue and choose feature request.
+
+### Does MS-TL support Teams free?
+Unfortunately, MS-TL does not support the free offering of Microsoft Teams. This is because functions that MS-TL relies on are not available in the free version. This may change in the future, in which case MS-TL would be updated to support when the functionality becomes available.
